@@ -1,0 +1,82 @@
+{
+  "name": "react-form-validator-plus",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A powerful, extensible React form validation library with built-in validators and easy customization",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:watch": "vitest watch",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src/**/*.{js,jsx,ts,tsx}",
+    "type-check": "tsc --noEmit",
+    "prepare": "npm run build",
+    "verify": "npm run test:run && npm run build",
+    "example:basic": "cd examples/basic && npm start",
+    "example:advanced": "cd examples/advanced && npm start"
+  },
+  "keywords": [
+    "react",
+    "form",
+    "validation",
+    "validator",
+    "extensible",
+    "customizable",
+    "hooks",
+    "typescript",
+    "javascript",
+    "form-validation",
+    "input-validation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0",
+    "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.0.0",
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/user-event": "^14.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "eslint": "^8.0.0",
+    "jsdom": "^23.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "terser": "^5.44.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/react-form-validator-plus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/react-form-validator-plus/issues"
+  },
+  "homepage": "https://github.com/yourusername/react-form-validator-plus#readme"
+}
