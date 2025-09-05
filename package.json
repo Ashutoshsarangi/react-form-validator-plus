@@ -46,7 +46,7 @@
     "form-validation",
     "input-validation"
   ],
-  "author": "Your Name",
+  "author": "Ashutosh sarangi",
   "license": "MIT",
   "peerDependencies": {
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0",
@@ -73,10 +73,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/react-form-validator-plus.git"
+    "url": "https://github.com/Ashutoshsarangi/react-form-validator-plus.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/react-form-validator-plus/issues"
+    "url": "https://github.com/Ashutoshsarangi/react-form-validator-plus/issues"
   },
-  "homepage": "https://github.com/yourusername/react-form-validator-plus#readme"
+  "homepage": "https://github.com/Ashutoshsarangi/react-form-validator-plus#readme"
 }
